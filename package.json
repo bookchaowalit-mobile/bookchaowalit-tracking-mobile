@@ -25,10 +25,13 @@
     "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^9.39.5",
     "typescript": "~5.5.0",
-    "typescript-eslint": "^8.71.0",
+    "typescript-eslint": "^8.74.0",
     "vitest": "^4.1.12"
   },
   "overrides": {
-    "serialize-javascript": "^7.0.5"
+    "serialize-javascript": "^7.0.5",
+    "@nativescript/webpack": {
+      "css": "npm:@adobe/css-tools@^5.0.0"
+    }
   }
 }
